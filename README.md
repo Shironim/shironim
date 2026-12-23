@@ -1,21 +1,21 @@
-# Hi there, I'm Dimas Seto 👋
+## Hi, I'm Dimas Seto 👋
 
-Software Engineer focused on building modern, performant web applications and leveraging AI-native development workflows. I specialize in the JavaScript/TypeScript and PHP ecosystems, crafting clean user interfaces and robust architectures.
+Fullstack software engineer in Semarang, Indonesia.
+I build local-first developer tools that help coding agents work from real code.
 
----
+### Open-source MCP servers
 
-### 🚀 What I Do
-* 💻 **Web Engineering:** Building end-to-end web applications with **Vue.js, Nuxt.js, Next.js, and modern backend architectures**.
-* 🤖 **AI Native Engineering:** Accelerating development and automating workflows using agentic environments and modern coding agents.
-* 🎨 **Prototyping to Production:** Designing clear UI/UX flows and wireframes before turning them into production-ready code.
+Coding agents often guess when they can't see how a codebase fits together.
+These local tools give them that context, and none of them upload your source code.
 
----
+- [Strata](https://strata.dimasseto.id): static and semantic analysis for frontend codebases, using SQLite and the TypeScript Language Service
+- [Septum](https://septum.dimasseto.id): maps symbols, entrypoints, and module boundaries across multiple languages
+- [OpenAPI MCP](https://openapi.dimasseto.id): searches, validates, and diffs API specs
+- [Spector](https://spector.dimasseto.id): audits live UI and accessibility through Chrome DevTools Protocol
+- [Verity](https://verity.dimasseto.id): verifies diffs and records evidence with SHA-256
 
-### 🛠️ Tech Stack & Workflow
+### Stack
 
-* **Languages & Core:** JavaScript (ES6+), TypeScript, PHP, Python, HTML5/CSS3
-* **Frontend:** Vue.js, Nuxt.js, Next.js, Tailwind CSS
-* **Backend:** Node.js, Laravel, RESTful APIs
-* **AI & Agentic Workflows:** Google Antigravity, OpenCode, Goose
-* **Design & Prototyping:** Pencil (.dev), Figma
-* **Environment & Tools:** Git, WSL2, Docker
+Go · TypeScript · Laravel · Nuxt · Vue · SQLite · PostgreSQL · Docker
+
+📫 Open to freelance work: [dimasseto.id](https://dimasseto.id)
