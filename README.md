@@ -18,4 +18,9 @@ These local tools give them that context, and none of them upload your source co
 
 Go · TypeScript · Laravel · Nuxt · Vue · SQLite · PostgreSQL · Docker
 
-📫 Open to freelance work: [dimasseto.id](https://dimasseto.id)
+### Contact
+
+Open to freelance work.
+
+- 📫 Email: [dimasseto.id@gmail.com](mailto:dimasseto.id@gmail.com)
+- 🌐 Website: [dimasseto.id](https://dimasseto.id)
